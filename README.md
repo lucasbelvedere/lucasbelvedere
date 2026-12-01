@@ -44,6 +44,14 @@ Traveling        ███░░  F1               ██░░░
 // patch notes: cybersecurity levels up in early 2027 when I start my master's
 ```
 
+## LeetCode Stats
+
+<div align="center">
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/lucasbelvedere?theme=dark&ext=heatmap)](https://leetcode.com/u/lucasbelvedere)
+
+</div>
+
 ---
 
 <div align="center">
@@ -52,6 +60,6 @@ Traveling        ███░░  F1               ██░░░
 
 <br><br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-cesar-belvedere-574810199/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-belvedere/)
 
 </div>
