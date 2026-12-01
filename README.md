@@ -2,7 +2,7 @@
 
 # Lucas Belvedere
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E97F7&center=true&vCenter=true&random=false&width=500&lines=Software+Engineer;AWS+Solutions+Architect;Software+Engineer+at+OC+Solar;Distributed+Systems+%26+System+Design" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E97F7&center=true&vCenter=true&random=false&width=500&lines=Software+Engineer;AWS+Solutions+Architect;Software+Engineer+at+OC+Solar" alt="Typing SVG" />
 
 </div>
 
@@ -13,12 +13,10 @@ I am a software engineer at **OC Solar** in Irvine, California, where I have bui
 I graduated from **UC Irvine** with a B.S. in Computer Science, specializing in Intelligent Systems, and I am starting my M.S. in Cybersecurity at **Georgia Tech** in early 2027. I simply enjoy learning computer science, and I do not plan on stopping anytime soon.
 
 <div align="center">
-  <a href="https://www.credly.com/badges/a9afac4c-2bc8-4337-8469-8248f887ea2a/public_url">
-    <img src="https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" alt="AWS Certified Solutions Architect – Associate" width="120"/>
-  </a>
-  <a href="https://www.credly.com/badges/38836c32-7814-4ef1-80ca-a2f202e986cc/public_url">
-    <img src="https://images.credly.com/size/680x680/images/f283df3d-1780-4c2d-947d-fc80eae0953b/image.png" alt="Certification" width="120"/>
-  </a>
+  <a href="https://www.credly.com/badges/a9afac4c-2bc8-4337-8469-8248f887ea2a/public_url"><img align="center" src="https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" alt="AWS Certified Solutions Architect – Associate" width="120"/></a>
+  <a href="https://www.credly.com/badges/38836c32-7814-4ef1-80ca-a2f202e986cc/public_url"><img align="center" src="https://images.credly.com/size/680x680/images/f283df3d-1780-4c2d-947d-fc80eae0953b/image.png" alt="Certification" width="120"/></a>
+  &emsp;
+  <a href="https://leetcode.com/u/lucasb2019/"><img align="center" src="https://leetcard.jacoblin.cool/lucasb2019?theme=dark&ext=heatmap" alt="LeetCode Stats" width="440"/></a>
 </div>
 
 ## Languages*
@@ -43,14 +41,6 @@ Traveling        ███░░  F1               ██░░░
 
 // patch notes: cybersecurity levels up in early 2027 when I start my master's
 ```
-
-## LeetCode Stats
-
-<div align="center">
-
-[![LeetCode Stats](https://leetcard.jacoblin.cool/lucasbelvedere?theme=dark&ext=heatmap)](https://leetcode.com/u/lucasbelvedere)
-
-</div>
 
 ---
 
